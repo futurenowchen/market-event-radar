@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "snapshot_date_tpe": "2026-12-01",
-  "generated_at_tpe": "2026-12-01T23:04:56.942470+08:00",
-  "update_mode": "smart",
+  "snapshot_date_tpe": "2026-12-02",
+  "generated_at_tpe": "2026-12-02T00:07:56.869861+08:00",
+  "update_mode": "daily",
   "macro_backend": "official-free-v1",
   "official_macro_ready": true,
-  "event_count": 7,
+  "event_count": 8,
   "source_health": {
     "jp_boj": true,
     "jp_esri": true,
@@ -28,6 +28,7 @@
   "provider_counts": {
     "official-kr-mods-cpi": 1,
     "official-kr-mods-industry": 1,
+    "official-tw-dgbas-cpi": 1,
     "official-us-bls-jolts": 1,
     "official-us-bls-nfp": 1,
     "official-us-dol-claims": 1,
@@ -310,6 +311,31 @@
           "source_series": "CES0500000003"
         }
       ]
+    },
+    {
+      "event_id": "official-tw-dgbas-cpi-20261208",
+      "time_tpe": "2026-12-08T16:00:00+08:00",
+      "title": "台灣消費者物價指數（CPI）",
+      "category": "總體經濟",
+      "importance": 3,
+      "tier": "S",
+      "country": "台灣",
+      "market_tags": [
+        "台灣",
+        "CPI",
+        "通膨",
+        "台股",
+        "央行"
+      ],
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "source": "行政院主計總處",
+      "source_url": "https://www.stat.gov.tw/News_NoticeCalendar.aspx?Dept=315000000H&PageSize=10&n=3717&page=2&sms=11505",
+      "status": "scheduled",
+      "expects_result": true,
+      "provider": "official-tw-dgbas-cpi",
+      "symbol": ""
     }
   ]
 }
