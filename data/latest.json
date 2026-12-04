@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "snapshot_date_tpe": "2026-12-04",
-  "generated_at_tpe": "2026-12-04T19:59:49.347116+08:00",
-  "update_mode": "daily",
+  "generated_at_tpe": "2026-12-04T21:35:50.279133+08:00",
+  "update_mode": "smart",
   "macro_backend": "official-free-v1",
   "official_macro_ready": true,
   "event_count": 7,
@@ -124,15 +124,57 @@
         "美元",
         "NASDAQ"
       ],
-      "actual": "",
+      "actual": "-6K",
       "forecast": "",
-      "previous": "",
+      "previous": "+144K",
       "source": "U.S. Bureau of Labor Statistics (BLS)",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-      "status": "scheduled",
+      "status": "released",
       "expects_result": true,
       "provider": "official-us-bls-nfp",
-      "symbol": ""
+      "symbol": "",
+      "metrics": [
+        {
+          "metric_id": "payroll_change",
+          "label": "非農新增就業",
+          "actual": "-6K",
+          "forecast": "",
+          "previous": "+144K",
+          "unit": "K",
+          "is_primary": true,
+          "source_series": "CES0000000001"
+        },
+        {
+          "metric_id": "unemployment_rate",
+          "label": "失業率",
+          "actual": "4%",
+          "forecast": "",
+          "previous": "4.1%",
+          "unit": "%",
+          "is_primary": false,
+          "source_series": "LNS14000000"
+        },
+        {
+          "metric_id": "avg_hourly_earnings_mom",
+          "label": "平均時薪 MoM",
+          "actual": "0.2%",
+          "forecast": "",
+          "previous": "0.4%",
+          "unit": "%",
+          "is_primary": false,
+          "source_series": "CES0500000003"
+        },
+        {
+          "metric_id": "avg_hourly_earnings_yoy",
+          "label": "平均時薪 YoY",
+          "actual": "3%",
+          "forecast": "",
+          "previous": "3.2%",
+          "unit": "%",
+          "is_primary": false,
+          "source_series": "CES0500000003"
+        }
+      ]
     },
     {
       "event_id": "official-tw-dgbas-cpi-20261208",
