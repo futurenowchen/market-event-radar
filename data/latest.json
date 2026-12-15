@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "snapshot_date_tpe": "2026-12-15",
-  "generated_at_tpe": "2026-12-15T00:01:05.773210+08:00",
-  "update_mode": "daily",
+  "generated_at_tpe": "2026-12-15T21:36:10.312931+08:00",
+  "update_mode": "smart",
   "macro_backend": "official-free-v1",
   "official_macro_ready": true,
   "event_count": 7,
@@ -51,12 +51,12 @@
         "NASDAQ",
         "台指"
       ],
-      "actual": "",
+      "actual": "5.7%",
       "forecast": "",
-      "previous": "6.5%",
+      "previous": "6.3%",
       "source": "U.S. Bureau of Labor Statistics (BLS)",
       "source_url": "https://www.bls.gov/schedule/news_release/ppi.htm",
-      "status": "scheduled",
+      "status": "released",
       "expects_result": true,
       "provider": "official-us-bls-ppi",
       "symbol": "",
@@ -64,9 +64,9 @@
         {
           "metric_id": "headline_yoy",
           "label": "Final Demand YoY",
-          "actual": "",
+          "actual": "5.7%",
           "forecast": "",
-          "previous": "6.5%",
+          "previous": "6.3%",
           "unit": "%",
           "is_primary": true,
           "source_series": "WPUFD4"
@@ -74,9 +74,9 @@
         {
           "metric_id": "headline_mom",
           "label": "Final Demand MoM",
-          "actual": "",
+          "actual": "-0.1%",
           "forecast": "",
-          "previous": "0.3%",
+          "previous": "0.1%",
           "unit": "%",
           "is_primary": false,
           "source_series": "WPSFD4"
@@ -84,9 +84,9 @@
         {
           "metric_id": "core_yoy",
           "label": "Core YoY（除食品/能源/貿易服務）",
-          "actual": "",
+          "actual": "4.9%",
           "forecast": "",
-          "previous": "4.9%",
+          "previous": "4.8%",
           "unit": "%",
           "is_primary": false,
           "source_series": "WPUFD49116"
@@ -94,9 +94,9 @@
         {
           "metric_id": "core_mom",
           "label": "Core MoM（除食品/能源/貿易服務）",
-          "actual": "",
+          "actual": "0.4%",
           "forecast": "",
-          "previous": "0.5%",
+          "previous": "0.4%",
           "unit": "%",
           "is_primary": false,
           "source_series": "WPSFD49116"
