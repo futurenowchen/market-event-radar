@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "snapshot_date_tpe": "2026-12-18",
-  "generated_at_tpe": "2026-12-18T22:17:02.393650+08:00",
-  "update_mode": "smart",
+  "snapshot_date_tpe": "2026-12-19",
+  "generated_at_tpe": "2026-12-19T00:02:23.175917+08:00",
+  "update_mode": "daily",
   "macro_backend": "official-free-v1",
   "official_macro_ready": true,
   "event_count": 9,
