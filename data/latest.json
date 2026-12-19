@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "snapshot_date_tpe": "2026-12-19",
-  "generated_at_tpe": "2026-12-19T00:02:23.175917+08:00",
-  "update_mode": "daily",
+  "generated_at_tpe": "2026-12-19T16:38:21.787321+08:00",
+  "update_mode": "smart",
   "macro_backend": "official-free-v1",
   "official_macro_ready": true,
-  "event_count": 9,
+  "event_count": 8,
   "source_health": {
     "jp_boj": true,
     "jp_esri": true,
@@ -28,7 +28,6 @@
   "provider_counts": {
     "official-jp-boj": 1,
     "official-jp-stat-cpi": 1,
-    "official-tw-cbc": 1,
     "official-us-bea-gdp": 1,
     "official-us-bea-pce": 1,
     "official-us-census-durable": 1,
@@ -36,31 +35,6 @@
     "official-us-dol-claims": 2
   },
   "events": [
-    {
-      "event_id": "official-tw-cbc-2026-12-17",
-      "time_tpe": "2026-12-17T16:30:00+08:00",
-      "title": "台灣中央銀行理監事會利率決議",
-      "category": "央行事件",
-      "importance": 3,
-      "tier": "S",
-      "country": "台灣",
-      "market_tags": [
-        "台灣",
-        "央行",
-        "利率",
-        "台幣",
-        "台股"
-      ],
-      "actual": "2%",
-      "forecast": "",
-      "previous": "2%",
-      "source": "中央銀行",
-      "source_url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html",
-      "status": "released",
-      "expects_result": true,
-      "provider": "official-tw-cbc",
-      "symbol": ""
-    },
     {
       "event_id": "official-us-dol-claims-2026-12-17",
       "time_tpe": "2026-12-17T21:30:00+08:00",
