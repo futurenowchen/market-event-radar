@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "snapshot_date_tpe": "2026-12-24",
-  "generated_at_tpe": "2026-12-24T00:04:03.520310+08:00",
+  "snapshot_date_tpe": "2026-12-25",
+  "generated_at_tpe": "2026-12-25T00:08:21.645611+08:00",
   "update_mode": "daily",
   "macro_backend": "official-free-v1",
   "official_macro_ready": true,
-  "event_count": 3,
+  "event_count": 5,
   "source_health": {
     "jp_boj": true,
     "jp_esri": true,
@@ -26,9 +26,10 @@
     "us_ism": true
   },
   "provider_counts": {
+    "official-kr-mods-cpi": 1,
     "official-kr-mods-industry": 1,
     "official-us-census-durable": 1,
-    "official-us-dol-claims": 1
+    "official-us-dol-claims": 2
   },
   "events": [
     {
@@ -116,6 +117,68 @@
       "expects_result": true,
       "provider": "official-kr-mods-industry",
       "symbol": ""
+    },
+    {
+      "event_id": "official-kr-mods-cpi-2026-12-31",
+      "time_tpe": "2026-12-31T07:00:00+08:00",
+      "title": "韓國消費者物價指數（CPI）",
+      "category": "總體經濟",
+      "importance": 3,
+      "tier": "S",
+      "country": "韓國",
+      "market_tags": [
+        "韓國",
+        "CPI",
+        "通膨",
+        "BOK",
+        "韓元"
+      ],
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "source": "Ministry of Data and Statistics, Korea",
+      "source_url": "https://mods.go.kr/cpiOaSchdlView.es?mid=b70203020000",
+      "status": "scheduled",
+      "expects_result": true,
+      "provider": "official-kr-mods-cpi",
+      "symbol": ""
+    },
+    {
+      "event_id": "official-us-dol-claims-2026-12-31",
+      "time_tpe": "2026-12-31T21:30:00+08:00",
+      "title": "美國初領失業救濟金人數（Initial Claims）",
+      "category": "總體經濟",
+      "importance": 3,
+      "tier": "A",
+      "country": "美國",
+      "market_tags": [
+        "美國",
+        "初領失業救濟",
+        "就業",
+        "Fed",
+        "美元"
+      ],
+      "actual": "",
+      "forecast": "",
+      "previous": "181K",
+      "source": "U.S. Department of Labor (ETA)",
+      "source_url": "https://www.dol.gov/newsroom/releases/eta",
+      "status": "scheduled",
+      "expects_result": true,
+      "provider": "official-us-dol-claims",
+      "symbol": "",
+      "metrics": [
+        {
+          "metric_id": "initial_claims",
+          "label": "初領失業救濟金",
+          "actual": "",
+          "forecast": "",
+          "previous": "181K",
+          "unit": "K",
+          "is_primary": true,
+          "source_series": "DOL UI Weekly Claims PDF"
+        }
+      ]
     }
   ]
 }
