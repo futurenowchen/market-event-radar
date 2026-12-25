@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "snapshot_date_tpe": "2026-12-25",
-  "generated_at_tpe": "2026-12-25T00:08:21.645611+08:00",
-  "update_mode": "daily",
+  "generated_at_tpe": "2026-12-25T21:30:37.222339+08:00",
+  "update_mode": "smart",
   "macro_backend": "official-free-v1",
   "official_macro_ready": true,
-  "event_count": 5,
+  "event_count": 4,
   "source_health": {
     "jp_boj": true,
     "jp_esri": true,
@@ -28,35 +28,9 @@
   "provider_counts": {
     "official-kr-mods-cpi": 1,
     "official-kr-mods-industry": 1,
-    "official-us-census-durable": 1,
     "official-us-dol-claims": 2
   },
   "events": [
-    {
-      "event_id": "official-us-census-durable-2026-12-23",
-      "time_tpe": "2026-12-23T21:30:00+08:00",
-      "title": "美國耐久財訂單（Durable Goods Orders）",
-      "category": "總體經濟",
-      "importance": 2,
-      "tier": "B",
-      "country": "美國",
-      "market_tags": [
-        "美國",
-        "耐久財",
-        "製造業",
-        "景氣",
-        "資本支出"
-      ],
-      "actual": "",
-      "forecast": "",
-      "previous": "",
-      "source": "U.S. Census Bureau",
-      "source_url": "https://www.census.gov/manufacturing/m3/adv/current/index.html",
-      "status": "scheduled",
-      "expects_result": true,
-      "provider": "official-us-census-durable",
-      "symbol": ""
-    },
     {
       "event_id": "official-us-dol-claims-2026-12-24",
       "time_tpe": "2026-12-24T21:30:00+08:00",
