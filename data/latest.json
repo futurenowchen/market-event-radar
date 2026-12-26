@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "snapshot_date_tpe": "2026-12-26",
-  "generated_at_tpe": "2026-12-26T00:07:10.583769+08:00",
+  "snapshot_date_tpe": "2026-12-27",
+  "generated_at_tpe": "2026-12-27T00:01:16.005995+08:00",
   "update_mode": "daily",
   "macro_backend": "official-free-v1",
   "official_macro_ready": true,
-  "event_count": 4,
+  "event_count": 3,
   "source_health": {
     "jp_boj": true,
     "jp_esri": true,
@@ -28,46 +28,9 @@
   "provider_counts": {
     "official-kr-mods-cpi": 1,
     "official-kr-mods-industry": 1,
-    "official-us-dol-claims": 2
+    "official-us-dol-claims": 1
   },
   "events": [
-    {
-      "event_id": "official-us-dol-claims-2026-12-24",
-      "time_tpe": "2026-12-24T21:30:00+08:00",
-      "title": "美國初領失業救濟金人數（Initial Claims）",
-      "category": "總體經濟",
-      "importance": 3,
-      "tier": "A",
-      "country": "美國",
-      "market_tags": [
-        "美國",
-        "初領失業救濟",
-        "就業",
-        "Fed",
-        "美元"
-      ],
-      "actual": "",
-      "forecast": "",
-      "previous": "181K",
-      "source": "U.S. Department of Labor (ETA)",
-      "source_url": "https://www.dol.gov/newsroom/releases/eta",
-      "status": "scheduled",
-      "expects_result": true,
-      "provider": "official-us-dol-claims",
-      "symbol": "",
-      "metrics": [
-        {
-          "metric_id": "initial_claims",
-          "label": "初領失業救濟金",
-          "actual": "",
-          "forecast": "",
-          "previous": "181K",
-          "unit": "K",
-          "is_primary": true,
-          "source_series": "DOL UI Weekly Claims PDF"
-        }
-      ]
-    },
     {
       "event_id": "official-kr-mods-industry-2026-12-30",
       "time_tpe": "2026-12-30T07:00:00+08:00",
