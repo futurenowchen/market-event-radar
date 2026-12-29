@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "snapshot_date_tpe": "2026-12-29",
-  "generated_at_tpe": "2026-12-29T00:01:04.973577+08:00",
+  "snapshot_date_tpe": "2026-12-30",
+  "generated_at_tpe": "2026-12-30T00:03:24.967685+08:00",
   "update_mode": "daily",
   "macro_backend": "official-free-v1",
   "official_macro_ready": true,
